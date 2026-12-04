@@ -1,4 +1,4 @@
-module github.com/xmidt-org/scytale
+module github.com/rdkcentral/scytale
 
 go 1.27.3
 
