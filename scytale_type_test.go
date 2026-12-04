@@ -11,7 +11,7 @@ import (
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 func TestKeySetConfig(t *testing.T) {

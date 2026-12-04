@@ -7,10 +7,10 @@ import (
 	"net/http"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/wrp-go/v3"
-	"github.com/xmidt-org/wrp-go/v3/wrpcontext"
-	"github.com/xmidt-org/wrp-go/v3/wrphttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3/wrpcontext"
+	"github.com/rdkcentral/wrp-go/v3/wrphttp"
 )
 
 type nonWRPResponseWriter struct {

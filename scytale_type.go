@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 // keySourceTimeout bounds each request made to fetch JWT verification keys.
