@@ -22,10 +22,10 @@ import (
 	"github.com/lestrrat-go/jwx/v4/jwk"
 	"github.com/lestrrat-go/jwx/v4/jwt"
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/touchstone"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/touchstone"
 	"go.uber.org/zap"
 
 	"github.com/rdkcentral/webpa-common/v2/xmetrics"

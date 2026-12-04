@@ -23,7 +23,6 @@ import (
 	"github.com/justinas/alice"
 	"github.com/lestrrat-go/jwx/v4/jwt"
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/spf13/viper"
 	"github.com/rdkcentral/bascule"
 	"github.com/rdkcentral/bascule/basculehash"
 	"github.com/rdkcentral/bascule/basculehttp"
@@ -35,6 +34,7 @@ import (
 	"github.com/rdkcentral/clortho/clorthozap"
 	"github.com/rdkcentral/touchstone"
 	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/spf13/viper"
 	"go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux"
 	"go.uber.org/zap"
 

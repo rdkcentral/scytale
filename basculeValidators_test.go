@@ -11,12 +11,12 @@ import (
 	"time"
 
 	"github.com/lestrrat-go/jwx/v4/jwt"
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/bascule"
 	"github.com/rdkcentral/bascule/basculehash"
 	"github.com/rdkcentral/bascule/basculehttp"
 	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 )
 
 type testJWT struct {

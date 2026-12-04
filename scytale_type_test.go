@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/clortho"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/clortho"
 )
 
 func TestKeySetConfig(t *testing.T) {

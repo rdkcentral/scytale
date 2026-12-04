@@ -13,9 +13,9 @@ import (
 
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/candlelight"
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"
-	"github.com/rdkcentral/candlelight"
 
 	"github.com/rdkcentral/webpa-common/v2/adapter"
 	"github.com/rdkcentral/webpa-common/v2/concurrent"
