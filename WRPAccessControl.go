@@ -8,11 +8,11 @@ import (
 	"slices"
 
 	"github.com/go-kit/kit/metrics"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 // partnerAuthority errors

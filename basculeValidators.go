@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"net/http"
 
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehash"
 	"github.com/spf13/cast"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehash"
 	"golang.org/x/crypto/bcrypt"
 )
 

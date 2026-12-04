@@ -12,12 +12,12 @@ import (
 	"strings"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/rdkcentral/clortho"
 
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 	"go.uber.org/zap"
 )
 

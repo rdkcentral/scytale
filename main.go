@@ -13,16 +13,16 @@ import (
 
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/candlelight"
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"
-	"github.com/xmidt-org/candlelight"
 
-	"github.com/xmidt-org/webpa-common/v2/adapter"
-	"github.com/xmidt-org/webpa-common/v2/concurrent"
+	"github.com/rdkcentral/webpa-common/v2/adapter"
+	"github.com/rdkcentral/webpa-common/v2/concurrent"
 
-	"github.com/xmidt-org/webpa-common/v2/server"
-	"github.com/xmidt-org/webpa-common/v2/service"
-	"github.com/xmidt-org/webpa-common/v2/service/servicecfg"
+	"github.com/rdkcentral/webpa-common/v2/server"
+	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service/servicecfg"
 )
 
 const (

@@ -3,7 +3,7 @@
 
 DOCKER       ?= docker
 APP          := scytale
-DOCKER_ORG   := ghcr.io/xmidt-org
+DOCKER_ORG   := ghcr.io/rdkcentral
 
 VERSION ?= $(shell git describe --tag --always --dirty)
 PROGVER ?= $(shell git describe --tags `git rev-list --tags --max-count=1` | tail -1 | sed 's/v\(.*\)/\1/')

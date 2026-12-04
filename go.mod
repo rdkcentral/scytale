@@ -1,4 +1,4 @@
-module github.com/xmidt-org/scytale
+module github.com/rdkcentral/scytale
 
 go 1.27.3
 
@@ -6,19 +6,19 @@ require (
 	github.com/go-kit/kit v0.13.0
 	github.com/gorilla/mux v1.8.1
 	github.com/justinas/alice v1.2.0
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.0
 	github.com/prometheus/client_golang v1.25.0
+	github.com/rdkcentral/bascule v1.8.7
+	github.com/rdkcentral/candlelight v0.4.5
+	github.com/rdkcentral/clortho v0.5.8
+	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/touchstone v0.1.11
+	github.com/rdkcentral/webpa-common/v2 v2.10.27
+	github.com/rdkcentral/wrp-go/v3 v3.7.5
 	github.com/spf13/cast v1.10.0
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/bascule v1.8.4
-	github.com/xmidt-org/candlelight v0.4.2
-	github.com/xmidt-org/clortho v0.5.3
-	github.com/xmidt-org/sallust v0.2.10
-	github.com/xmidt-org/touchstone v0.1.9
-	github.com/xmidt-org/webpa-common/v2 v2.10.20
-	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux v0.72.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.59.0
@@ -44,7 +44,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.31.0 // indirect
-	github.com/hashicorp/consul/api v1.35.0 // indirect
+	github.com/hashicorp/consul/api v1.35.1 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
@@ -62,11 +62,16 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
+	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/philhofer/fwd v1.2.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.72.1 // indirect
+	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
+	github.com/rdkcentral/chronon v0.1.17 // indirect
+	github.com/rdkcentral/eventor v1.0.55 // indirect
+	github.com/rdkcentral/wrp-go/v5 v5.4.9 // indirect
+	github.com/rdkcentral/wrphttp v0.4.5 // indirect
 	github.com/sagikazarmark/locafero v0.12.0 // indirect
 	github.com/segmentio/ksuid v1.0.4 // indirect
 	github.com/spaolacci/murmur3 v1.1.0 // indirect
@@ -75,10 +80,6 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
 	github.com/ugorji/go/codec v1.2.14 // indirect
-	github.com/xmidt-org/chronon v0.1.15 // indirect
-	github.com/xmidt-org/eventor v1.0.51 // indirect
-	github.com/xmidt-org/wrp-go/v5 v5.4.7 // indirect
-	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect

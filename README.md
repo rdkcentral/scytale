@@ -1,14 +1,18 @@
 # scytale
 (pronounced "skit-uh-​lee")
 
-[![Build Status](https://github.com/xmidt-org/scytale/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/scytale/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/scytale/coverage.svg?branch=main)](https://codecov.io/github/xmidt-org/scytale?branch=main)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/scytale/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/scytale.svg)](https://github.com/xmidt-org/scytale/releases)
+[![Build Status](https://github.com/rdkcentral/scytale/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/scytale/actions/workflows/ci.yml)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/scytale/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/scytale.svg)](https://github.com/rdkcentral/scytale/releases)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/scytale](https://github.com/xmidt-org/scytale).
+> The Go module path is now `github.com/rdkcentral/scytale`. To migrate, change
+> imports of `github.com/xmidt-org/scytale` to `github.com/rdkcentral/scytale`.
 
 ## Summary
 Scytale is the API server of [XMiDT](https://xmidt.io/). Scytale will fanout the
-API request to all the [petasoses](https://github.com/xmidt-org/petasos) that scytale knows of.
+API request to all the [petasoses](https://github.com/rdkcentral/petasos) that scytale knows of.
 
 ## Table of Contents
 
@@ -47,15 +51,15 @@ version 1.11 or greater. Find more information on the [Go website](https://golan
 
 You can directly use `go get` to put the scytale binary into your `GOPATH`:
 ```bash
-GO111MODULE=on go get github.com/xmidt-org/scytale
+GO111MODULE=on go get github.com/rdkcentral/scytale
 ```
 
 You can also clone the repository yourself and build using make:
 
 ```bash
-mkdir -p $GOPATH/src/github.com/xmidt-org
-cd $GOPATH/src/github.com/xmidt-org
-git clone git@github.com:xmidt-org/scytale.git
+mkdir -p $GOPATH/src/github.com/rdkcentral
+cd $GOPATH/src/github.com/rdkcentral
+git clone git@github.com:rdkcentral/scytale.git
 cd scytale
 make build
 ```
