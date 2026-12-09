@@ -6,11 +6,11 @@ require (
 	github.com/go-kit/kit v0.13.0
 	github.com/gorilla/mux v1.8.1
 	github.com/justinas/alice v1.2.0
-	github.com/lestrrat-go/jwx/v4 v4.7.1
+	github.com/lestrrat-go/jwx/v4 v4.7.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/bascule v1.8.7
 	github.com/rdkcentral/candlelight v0.4.5
-	github.com/rdkcentral/clortho v0.5.8
+	github.com/rdkcentral/clortho v0.5.10
 	github.com/rdkcentral/sallust v0.2.12
 	github.com/rdkcentral/touchstone v0.1.11
 	github.com/rdkcentral/webpa-common/v2 v2.10.27
@@ -56,7 +56,7 @@ require (
 	github.com/hashicorp/serf v0.10.4 // indirect
 	github.com/influxdata/influxdb1-client v0.0.0-20220302092344-a9ab5670611c // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
-	github.com/lestrrat-go/dsig v1.4.0 // indirect
+	github.com/lestrrat-go/dsig v1.5.0 // indirect
 	github.com/lestrrat-go/option/v3 v3.0.0-alpha1 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
@@ -68,7 +68,7 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
-	github.com/rdkcentral/chronon v0.1.17 // indirect
+	github.com/rdkcentral/chronon v0.1.18 // indirect
 	github.com/rdkcentral/eventor v1.0.55 // indirect
 	github.com/rdkcentral/wrp-go/v5 v5.4.9 // indirect
 	github.com/rdkcentral/wrphttp v0.4.5 // indirect
