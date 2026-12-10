@@ -4,6 +4,7 @@
 package main
 
 import (
+	"bytes"
 	"context"
 	"io"
 	"net/http"
@@ -13,6 +14,7 @@ import (
 	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/rdkcentral/wrp-go/v3/wrphttp"
 	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 )
 
@@ -101,6 +103,88 @@ func TestFanoutRequest(t *testing.T) {
 				assert.Equal(testCase.Entity.Message.Destination, r.Header.Get("X-Webpa-Device-Name"))
 			}
 		})
+	}
+}
+
+// TestRawMsgpackPayloadIsForwarded proves that a request carrying X-Xmidt-* headers and
+// a raw msgpack body (which is not a WRP envelope) is not dropped: the body becomes the
+// payload of the WRP message that is sent to talaria.
+func TestRawMsgpackPayloadIsForwarded(t *testing.T) {
+	// msgpack for {"weekly": []}, deliberately not a valid WRP message
+	rawPayload := append([]byte{0x81, 0xa6}, append([]byte("weekly"), 0x90)...)
+
+	tests := []struct {
+		name string
+		wrap func(http.Handler) wrphttp.HandlerFunc
+	}{
+		{
+			name: "no wrp check",
+			wrap: newWRPFanoutHandler,
+		},
+		{
+			name: "wrp check",
+			wrap: func(h http.Handler) wrphttp.HandlerFunc {
+				authority := new(mockWRPAccessAuthority)
+				authority.On("authorizeWRP", mock.Anything, mock.Anything).Return(false, nil)
+				return newWRPFanoutHandlerWithPIDCheck(h, authority)
+			},
+		},
+	}
+
+	incomingTypes := []string{wrp.Msgpack.ContentType(), wrp.MimeTypeOctetStream}
+
+	for _, tc := range tests {
+		for _, incomingType := range incomingTypes {
+			t.Run(tc.name+"/"+incomingType, func(t *testing.T) {
+				assert := assert.New(t)
+				require := require.New(t)
+
+				var (
+					called      bool
+					body        []byte
+					contentType string
+					length      int64
+					deviceName  string
+				)
+
+				fanoutHandler := http.HandlerFunc(func(_ http.ResponseWriter, r *http.Request) {
+					called = true
+					var err error
+					body, err = io.ReadAll(r.Body)
+					require.NoError(err)
+					contentType = r.Header.Get("Content-Type")
+					length = r.ContentLength
+					deviceName = r.Header.Get("X-Webpa-Device-Name")
+				})
+
+				handler := wrphttp.NewHTTPHandler(tc.wrap(fanoutHandler),
+					wrphttp.WithDecoder(wrphttp.DecodeEntityFromSources(wrp.Msgpack, true)),
+					wrphttp.WithNewResponseWriter(nonWRPResponseWriterFactory))
+
+				r := httptest.NewRequestWithContext(context.Background(), http.MethodPost, "/api/v3/device", bytes.NewReader(rawPayload))
+				r.Header.Set("Content-Type", incomingType)
+				r.Header.Set(wrphttp.MessageTypeHeader, "Update")
+				r.Header.Set("X-Webpa-Device-Name", "mac:087e64fde6af/aker/schedule")
+				r.Header.Set("X-Xmidt-Source", "dns:ramki")
+				r.Header.Set("X-Xmidt-Transaction-Uuid", "514cfdb9-9f4b-4239-99be-73e3b1afb9de")
+
+				w := httptest.NewRecorder()
+				handler.ServeHTTP(w, r)
+
+				require.True(called, "fanout handler was not reached, response code %d", w.Code)
+				assert.Equal(wrp.Msgpack.ContentType(), contentType)
+				assert.Equal(int64(len(body)), length)
+				assert.NotEmpty(body)
+
+				var msg wrp.Message
+				require.NoError(wrp.NewDecoderBytes(body, wrp.Msgpack).Decode(&msg))
+				assert.Equal(wrp.UpdateMessageType, msg.Type)
+				assert.Equal(rawPayload, msg.Payload)
+				// the incoming content type only labels the payload inside the envelope
+				assert.Equal(incomingType, msg.ContentType)
+				assert.Equal(msg.Destination, deviceName)
+			})
+		}
 	}
 }
 
