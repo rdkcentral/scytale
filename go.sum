@@ -206,8 +206,8 @@ github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2N
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
 github.com/rdkcentral/sallust v0.2.12 h1:h/zPmnozv6vEqYdiFIrjFcw9dEg9ZbKAoY8cs/GYXTU=
 github.com/rdkcentral/sallust v0.2.12/go.mod h1:wK3HUwqA+FNnkLE9nvQKBa3vjyibtIuMc6NW49fm/aw=
-github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
-github.com/rdkcentral/touchstone v0.1.11/go.mod h1:tKNAXOqGnu7IzfV9wgstgj2jpcBsScIyySzyfsJ9xw8=
+github.com/rdkcentral/touchstone v0.1.12 h1:4rfDLeeQSw2mNddN1nHkpDdaWa6WD4FqDGw2m5vmscc=
+github.com/rdkcentral/touchstone v0.1.12/go.mod h1:oVDBdBCfK5EPm3FtNE6BN443qeOcKGfsctokMt9dJ8o=
 github.com/rdkcentral/webpa-common/v2 v2.10.27 h1:wjKl8vey2c8TdJxC/WOVtsDzUUapuIamSf2y7gjurtM=
 github.com/rdkcentral/webpa-common/v2 v2.10.27/go.mod h1:uM2dqcBeT6Xj/4JAeE3ry1mWDOrYVLO3lfguizvP2kQ=
 github.com/rdkcentral/wrp-go/v3 v3.7.5 h1:KnmLPQz+estnf3WBMSXc1IjXmrgfY680EYBmfnGpPEI=
