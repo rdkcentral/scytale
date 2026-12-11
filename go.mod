@@ -11,7 +11,7 @@ require (
 	github.com/rdkcentral/bascule v1.8.7
 	github.com/rdkcentral/candlelight v0.4.5
 	github.com/rdkcentral/clortho v0.5.10
-	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/sallust v0.2.13
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/webpa-common/v2 v2.10.27
 	github.com/rdkcentral/wrp-go/v3 v3.7.5
