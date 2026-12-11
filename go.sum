@@ -210,8 +210,8 @@ github.com/rdkcentral/touchstone v0.1.12 h1:4rfDLeeQSw2mNddN1nHkpDdaWa6WD4FqDGw2
 github.com/rdkcentral/touchstone v0.1.12/go.mod h1:oVDBdBCfK5EPm3FtNE6BN443qeOcKGfsctokMt9dJ8o=
 github.com/rdkcentral/webpa-common/v2 v2.10.27 h1:wjKl8vey2c8TdJxC/WOVtsDzUUapuIamSf2y7gjurtM=
 github.com/rdkcentral/webpa-common/v2 v2.10.27/go.mod h1:uM2dqcBeT6Xj/4JAeE3ry1mWDOrYVLO3lfguizvP2kQ=
-github.com/rdkcentral/wrp-go/v3 v3.7.5 h1:KnmLPQz+estnf3WBMSXc1IjXmrgfY680EYBmfnGpPEI=
-github.com/rdkcentral/wrp-go/v3 v3.7.5/go.mod h1:GZdvYpeBC/oUlykU15lI59+/pC/kkjhvlmPL2UNrYvM=
+github.com/rdkcentral/wrp-go/v3 v3.7.6 h1:x/kVBqekqgnwh3eu6DbBe372jf+FDx/wAW1dPZVwA98=
+github.com/rdkcentral/wrp-go/v3 v3.7.6/go.mod h1:LHjIKaZxu1gM5gyR9UJU7EB0D79UjUIzb3GMKbyVzbQ=
 github.com/rdkcentral/wrp-go/v5 v5.4.9 h1:PMX3EwFVfB7PKubfRYRF1VUmOdFtXoZu7SwnETbm8ro=
 github.com/rdkcentral/wrp-go/v5 v5.4.9/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
 github.com/rdkcentral/wrphttp v0.4.5 h1:tqngTgNS2e6/kuNHJ1cfxDZ2/CoZi+8AmDNodgXDbTw=
