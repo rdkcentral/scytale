@@ -10,7 +10,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/bascule v1.8.8
 	github.com/rdkcentral/candlelight v0.4.6
-	github.com/rdkcentral/clortho v0.5.10
+	github.com/rdkcentral/clortho v0.5.11
 	github.com/rdkcentral/sallust v0.2.13
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/webpa-common/v2 v2.10.28
